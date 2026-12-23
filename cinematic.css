@@ -1,0 +1,37 @@
+/* Rillstead uses quiet, warm light rather than an animated clinical interface. */
+.rillstead-home.pv-home,main[data-interior="rillstead-physiotherapy"]{color:#322436;background:#fcf8f1}
+.rillstead-home :is(h1,h2,h3),main[data-interior="rillstead-physiotherapy"] :is(.intro h1,.pv-guide-title h1,.pv-guide-content h2){font-family:Georgia,'Times New Roman',serif;font-weight:400;letter-spacing:-.055em;color:inherit}
+.rillstead-home .pv-hero{background:linear-gradient(110deg,#f5ecf2 0,#f7ede5 54%,#e5e8dc 100%);padding-block:clamp(45px,7.9vw,113px)}
+.rillstead-home .pv-hero .pv-split{grid-template-columns:minmax(0,.91fr) minmax(0,1.09fr);gap:clamp(28px,5vw,76px)}
+.rillstead-home .pv-hero h1{font-size:clamp(3.3rem,7vw,7.6rem);max-width:9.8ch}
+.rillstead-home .pv-hero-image{border-radius:min(15vw,180px) min(15vw,180px) 8px 8px;box-shadow:0 10px 30px #32243615}
+.rillstead-home .pv-hero-image img{aspect-ratio:1.1;object-position:53% center}
+.rillstead-home .pv-segment-top{display:grid;grid-template-columns:.9fr 1.1fr;align-items:center;gap:18px 45px}
+.rillstead-home .pv-cardgrid{display:grid;grid-template-columns:1fr}
+.rillstead-home .pv-cardgrid article{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.05fr) minmax(0,.55fr);align-items:center;gap:12px 24px;padding:clamp(18px,2.4vw,34px) 0}
+.rillstead-home .pv-cardgrid article + article{border-top:1px solid #d6c9d8;border-left:0}
+.rillstead-home .pv-cardgrid article .pv-plain{margin-top:0;align-self:center;color:#543767}
+.rillstead-home .pv-feature{background:#e3e8da}
+.rillstead-home .pv-checklist{background:#f4f5ed;list-style-position:outside;padding:0 20px 0 39px;border:1px solid #aebdb3;border-radius:8px}
+.rillstead-home .pv-checklist li:last-child{border:0}
+main[data-interior="rillstead-physiotherapy"] .intro{padding-block:clamp(42px,7.2vw,102px);background:#f1e7ec;position:relative;isolation:isolate;border-bottom:1px solid #d6c9d8}
+main[data-interior="rillstead-physiotherapy"] .intro::before{content:"";position:absolute;z-index:-1;inset:0;box-shadow:0 0 0 100vmax #f1e7ec;clip-path:inset(0 -100vmax)}
+main[data-interior="rillstead-physiotherapy"] .intro h1{font-size:clamp(3.3rem,8vw,7.85rem);max-width:10.8ch}
+main[data-interior="rillstead-physiotherapy"] .intro>p{max-width:42ch}
+main[data-interior="rillstead-physiotherapy"] .info,.rillstead-home .pv-guide-grid{padding-block:clamp(25px,4.2vw,65px)}
+main[data-interior="rillstead-physiotherapy"] .pv-guide-title{background:#f1e7ec;border-bottom:1px solid #d6c9d8}
+main[data-interior="rillstead-physiotherapy"] .pv-guide-grid .pv-note{background:#e8eee2;border-left:3px solid #7b9275}
+@media(max-width:650px){
+ .rillstead-home .pv-hero .pv-split,.rillstead-home .pv-segment-top,.rillstead-home .pv-cardgrid article{grid-template-columns:1fr}
+ .rillstead-home .pv-hero h1{font-size:clamp(3.04rem,11vw,5rem)}
+ .rillstead-home .pv-hero-image{border-radius:55px 55px 7px 7px}
+ .rillstead-home .pv-hero-image img{aspect-ratio:1.53}
+ .rillstead-home .pv-cardgrid article{gap:8px}
+}
+@media(prefers-reduced-motion:no-preference){
+ [data-scene=heading].scene-entered{animation:rillstead-type .88s cubic-bezier(.23,.59,.38,1) both}
+ [data-scene=photo].scene-entered{animation:rillstead-light 1.08s cubic-bezier(.23,.59,.38,1) both}
+}
+@keyframes rillstead-type{from{opacity:.83;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+@keyframes rillstead-light{from{opacity:.78;filter:saturate(.87)}to{opacity:1;filter:saturate(1)}}
+
