@@ -1,0 +1,2 @@
+# Rillstead
+A five-page fictional clinic identity and orientation demo by Theboomflame. Start at index.html. No build, dependency, API, health record, medical advice or patient input. The visit planner updates a local choice, downloads a generic checklist, and uses an isolated print stylesheet. Plain HTML, CSS, and JavaScript. All graphics are original; the open Manrope license is included. Demo pages opt out of search indexing.
